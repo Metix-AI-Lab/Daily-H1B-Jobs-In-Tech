@@ -1,0 +1,19 @@
+name: Update job listings
+on:
+  push:
+    branches: [main]
+  create:
+  workflow_dispatch:
+  schedule:
+    - cron: '47 2 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-job-list
+  cancel-in-progress: false
+
+jobs:
+  update:
+    uses: Metix-AI-Lab/daily-job-lists/.github/workflows/publish-list.yml@main
