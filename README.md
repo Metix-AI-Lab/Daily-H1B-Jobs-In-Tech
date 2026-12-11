@@ -1,42 +1,47 @@
-# Internships jobs
+# US H-1B jobs in tech
 
-[All job lists](https://github.com/Metix-AI-Lab/daily-job-lists) · [US H-1B jobs](https://github.com/Metix-AI-Lab/Daily-H1B-Jobs-In-Tech)
+[All job lists](https://github.com/Metix-AI-Lab/daily-job-lists) · [Full H-1B table](jobs.csv) · [Evidence rules](https://github.com/Metix-AI-Lab/daily-job-lists/blob/main/METHODOLOGY.md#h-1b-evidence)
 
-**2026-12-11 UTC** · **77** postings in the last 7 days · 129/129 employer feeds refreshed.
+**2026-12-11 UTC** · **10** US openings posted in the last 30 days · 129/129 employer feeds refreshed.
 
-| Career field | Jobs this week |
-| --- | ---: |
-| [Software Engineering](https://github.com/Metix-AI-Lab/2026-Software-Engineer-Internship) | 7 |
-| [Data Analysis & Science](https://github.com/Metix-AI-Lab/2026-Data-Analysis-Internship) | 0 |
-| [Business Analysis](https://github.com/Metix-AI-Lab/2026-Business-Analyst-Internship) | 1 |
-| [Management & Operations](https://github.com/Metix-AI-Lab/2026-Management-Internship) | 6 |
-| [Engineering & Development](https://github.com/Metix-AI-Lab/2026-Engineer-Internship) | 26 |
-| [Creative & Design](https://github.com/Metix-AI-Lab/2026-Design-Internship) | 11 |
-| [Product Management](https://github.com/Metix-AI-Lab/2026-Product-Management-Internship) | 0 |
-| [Sales & Business Development](https://github.com/Metix-AI-Lab/2026-Sales-Internship) | 1 |
-| [Accounting & Finance](https://github.com/Metix-AI-Lab/2026-Account-Internship) | 5 |
-| [Arts & Entertainment](https://github.com/Metix-AI-Lab/2026-Art-Internship) | 1 |
-| [Legal & Compliance](https://github.com/Metix-AI-Lab/2026-Legal-Internship) | 1 |
-| [Human Resources](https://github.com/Metix-AI-Lab/2026-HR-Internship) | 6 |
-| [Public Sector & Government](https://github.com/Metix-AI-Lab/2026-Public-Sector-Internship) | 7 |
-| [Education & Training](https://github.com/Metix-AI-Lab/2026-Education-Internship) | 0 |
-| [Customer Service & Support](https://github.com/Metix-AI-Lab/2026-Support-Internship) | 1 |
-| [Marketing & Communications](https://github.com/Metix-AI-Lab/2026-Marketing-Internship) | 2 |
-| [Consulting](https://github.com/Metix-AI-Lab/2026-Consultant-Internship) | 2 |
+**0 posting-specific** · The employer mentions H-1B sponsorship or transfers in the posting.
+**10 historical** · A certified H-1B labor condition application links this employer to a matching occupation in the past 24 months. Confirm this opening’s policy with the employer.
 
-[Download the complete internship CSV](jobs.csv)
+[Software Engineering](#software-engineering) | [Product Management](#product-management) | [Marketing & Communications](#marketing--communications) | [Creative & Design](#creative--design)
 
-## Latest openings
+## Software Engineering
 
-| Company | Job title | Location | Work model | Date posted |
-| --- | --- | --- | --- | --- |
-| [AECOM](<https://careers.smartrecruiters.com/AECOM2>) | [Construction Intern - AECOM Hunt](<https://jobs.smartrecruiters.com/AECOM2/744000166486400>) | Philadelphia, PA, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/AECOM2>) | [Dam Safety Engineering Intern](<https://jobs.smartrecruiters.com/AECOM2/744000166520178>) | Germantown, MD, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/AECOM2>) | [Engineering Intern](<https://jobs.smartrecruiters.com/AECOM2/744000166525569>) | Houston, TX, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/AECOM2>) | [Environmental Science Intern](<https://jobs.smartrecruiters.com/AECOM2/744000166534258>) | Mississauga, ON, Canada | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/AECOM2>) | [Structural Dam Safety Engineer Intern](<https://jobs.smartrecruiters.com/AECOM2/744000166486219>) | Germantown, MD, United States | Not stated | 2026-12-10 |
-| [Asana](<https://job-boards.greenhouse.io/asana>) | [Software Engineer Intern](<https://job-boards.greenhouse.io/embed/job_app?for=asana&token=8443370>) | Vancouver, BC | Not stated | 2026-12-10 |
-| [Bosch Group](<https://careers.smartrecruiters.com/BoschGroup>) | [A.I. Integration Intern](<https://jobs.smartrecruiters.com/BoschGroup/744000166533729>) | Albion, IN, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/BoschGroup>) | [Human Resources Intern (Winter 2027)](<https://jobs.smartrecruiters.com/BoschGroup/744000166445979>) | Londonderry, NH, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/BoschGroup>) | [Motorsport Engineering Internship - 2027](<https://jobs.smartrecruiters.com/BoschGroup/744000166537239>) | Farmington Hills, MI, United States | Not stated | 2026-12-10 |
-| [Celonis](<https://job-boards.greenhouse.io/celonis>) | [Summernaut Program - AI &amp; Management Consulting (Value Engineering) Summer Intern](<https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003>) | New York, US, New York | Not stated | 2026-12-10 |
+2 matches. 
+
+| Company | Job title | Level | US location | H-1B evidence | Apply | Date posted |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Stripe](<https://job-boards.greenhouse.io/stripe>) | Software Engineer, Terminal Developer Productivity | Not stated | US - San Francisco, Seattle, New York City | [Historical LCA · I-200-26261-245063](<https://h1bperm.com/case/I-200-26261-245063>) | [Apply](<https://stripe.com/jobs/search?gh_jid=8318506>) | 2026-12-08 |
+| [Stripe](<https://job-boards.greenhouse.io/stripe>) | Staff Software Engineer, Batch Compute | Staff / lead | Seattle | [Historical LCA · I-200-26261-245063](<https://h1bperm.com/case/I-200-26261-245063>) | [Apply](<https://stripe.com/jobs/search?gh_jid=8417797>) | 2026-11-25 |
+
+## Product Management
+
+6 matches. 
+
+| Company | Job title | Level | US location | H-1B evidence | Apply | Date posted |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Stripe](<https://job-boards.greenhouse.io/stripe>) | Staff Product Manager, Experimental Projects | Staff / lead | San Francisco, New York, Seattle, US - Remote | [Historical LCA · I-200-26174-041911](<https://h1bperm.com/case/I-200-26174-041911>) | [Apply](<https://stripe.com/jobs/search?gh_jid=8422270>) | 2026-12-01 |
+| [Stripe](<https://job-boards.greenhouse.io/stripe>) | Product Manager, Stripe Business Network | Not stated | NYC / SSF / SEA / Chicago / US-Remote | [Historical LCA · I-200-26174-041911](<https://h1bperm.com/case/I-200-26174-041911>) | [Apply](<https://stripe.com/jobs/search?gh_jid=8414351>) | 2026-11-24 |
+| [Stripe](<https://job-boards.greenhouse.io/stripe>) | Staff Product Manager, Infrastructure | Staff / lead | US-Seattle, US-Remote | [Historical LCA · I-200-26174-041911](<https://h1bperm.com/case/I-200-26174-041911>) | [Apply](<https://stripe.com/jobs/search?gh_jid=8165265>) | 2026-11-19 |
+| [Stripe](<https://job-boards.greenhouse.io/stripe>) | Product Manager, Financial Connections | Not stated | SSF / Seattle / NYC / Chicago | [Historical LCA · I-200-26174-041911](<https://h1bperm.com/case/I-200-26174-041911>) | [Apply](<https://stripe.com/jobs/search?gh_jid=8384434>) | 2026-11-17 |
+| [Stripe](<https://job-boards.greenhouse.io/stripe>) | Product Manager, Consumer Bank Network | Not stated | SEA / NYC / Chicago | [Historical LCA · I-200-26174-041911](<https://h1bperm.com/case/I-200-26174-041911>) | [Apply](<https://stripe.com/jobs/search?gh_jid=8384438>) | 2026-11-12 |
+| [↳](<https://job-boards.greenhouse.io/stripe>) | Staff Product Manager, Custom Objects | Staff / lead | San Francisco, California | [Historical LCA · I-200-26174-041911](<https://h1bperm.com/case/I-200-26174-041911>) | [Apply](<https://stripe.com/jobs/search?gh_jid=8315951>) | 2026-11-12 |
+
+## Marketing & Communications
+
+0 matches. 
+
+No matching openings in this window.
+
+## Creative & Design
+
+2 matches. 
+
+| Company | Job title | Level | US location | H-1B evidence | Apply | Date posted |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Figma](<https://job-boards.greenhouse.io/figma>) | Product Designer, FigJam | Not stated | San Francisco, CA / New York, NY / United States | [Historical LCA · I-200-26133-906930](<https://h1bperm.com/case/I-200-26133-906930>) | [Apply](<https://boards.greenhouse.io/figma/jobs/6282422004?gh_jid=6282422004>) | 2026-12-10 |
+| [Figma](<https://job-boards.greenhouse.io/figma>) | Product Designer, Growth | Not stated | San Francisco, CA / New York, NY / United States | [Historical LCA · I-200-26133-906930](<https://h1bperm.com/case/I-200-26133-906930>) | [Apply](<https://boards.greenhouse.io/figma/jobs/6251104004?gh_jid=6251104004>) | 2026-11-16 |
