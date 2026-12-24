@@ -4,7 +4,7 @@
 
 [All job lists](https://github.com/Metix-AI-Lab/daily-job-lists) · [H-1B evidence rules](https://github.com/Metix-AI-Lab/daily-job-lists/blob/main/METHODOLOGY.md#h-1b-evidence)
 
-**0 picks** · Employer publication dates **2026-12-21 to 2026-12-23 UTC** · Refreshed daily · Up to 3, one per employer.
+**0 picks** · Employer publication dates **2026-12-22 to 2026-12-24 UTC** · Refreshed daily · Up to 3, one per employer.
 
 The evidence link opens the employer’s statement or a matching historical LCA. When only a filing is available, ask the employer about this opening.
 
